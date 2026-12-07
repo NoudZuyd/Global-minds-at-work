@@ -1,0 +1,14 @@
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+spacy
+wordcloud
+bertopic
+sentence-transformers
+umap-learn
+transformers
+torch
+ipykernel
+nbformat
